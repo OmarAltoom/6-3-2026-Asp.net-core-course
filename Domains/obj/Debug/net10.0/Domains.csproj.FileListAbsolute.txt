@@ -1,0 +1,11 @@
+D:\Courses\WebApplication2\Domains\bin\Debug\net10.0\Domains.deps.json
+D:\Courses\WebApplication2\Domains\bin\Debug\net10.0\Domains.dll
+D:\Courses\WebApplication2\Domains\bin\Debug\net10.0\Domains.pdb
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.AssemblyInfoInputs.cache
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.AssemblyInfo.cs
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.csproj.CoreCompileInputs.cache
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.dll
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\refint\Domains.dll
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\Domains.pdb
+D:\Courses\WebApplication2\Domains\obj\Debug\net10.0\ref\Domains.dll

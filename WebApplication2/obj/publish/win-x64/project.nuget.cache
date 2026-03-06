@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "v3qI3TzieJ8=",
+  "success": true,
+  "projectFilePath": "D:\\Courses\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khodr\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

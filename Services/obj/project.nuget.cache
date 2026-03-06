@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mUvWvJKoPhg=",
+  "success": true,
+  "projectFilePath": "D:\\Courses\\WebApplication2\\Services\\Services.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khodr\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
+    "C:\\Users\\khodr\\.nuget\\packages\\mapster\\7.4.0\\mapster.7.4.0.nupkg.sha512",
+    "C:\\Users\\khodr\\.nuget\\packages\\mapster.core\\1.2.1\\mapster.core.1.2.1.nupkg.sha512"
+  ],
+  "logs": []
+}

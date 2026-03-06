@@ -1,0 +1,11 @@
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\WebApplication2.exe
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\appsettings.Development.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\appsettings.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\appsettings.Production.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\appsettings.Staging.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\dotnet-tools.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\WebApplication2.dll
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\WebApplication2.deps.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\WebApplication2.runtimeconfig.json
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\WebApplication2.pdb
+D:\Courses\WebApplication2\WebApplication2\obj\Release\net10.0\win-x64\PubTmp\Out\BCrypt.Net-Next.dll

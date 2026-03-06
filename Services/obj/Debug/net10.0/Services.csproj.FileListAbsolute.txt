@@ -1,0 +1,17 @@
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Services.deps.json
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Services.dll
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Services.pdb
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.AssemblyInfoInputs.cache
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.AssemblyInfo.cs
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.csproj.CoreCompileInputs.cache
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.dll
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\refint\Services.dll
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.pdb
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\ref\Services.dll
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Domains.dll
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Infrastractures.dll
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Domains.pdb
+D:\Courses\WebApplication2\Services\bin\Debug\net10.0\Infrastractures.pdb
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.csproj.AssemblyReference.cache
+D:\Courses\WebApplication2\Services\obj\Debug\net10.0\Services.csproj.Up2Date

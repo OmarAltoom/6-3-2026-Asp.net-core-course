@@ -1,0 +1,12 @@
+D:\Courses\WebApplication2\Infrastractures\bin\Debug\net10.0\Infrastractures.deps.json
+D:\Courses\WebApplication2\Infrastractures\bin\Debug\net10.0\Infrastractures.dll
+D:\Courses\WebApplication2\Infrastractures\bin\Debug\net10.0\Infrastractures.pdb
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.GeneratedMSBuildEditorConfig.editorconfig
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.AssemblyInfoInputs.cache
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.AssemblyInfo.cs
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.csproj.CoreCompileInputs.cache
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.dll
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\refint\Infrastractures.dll
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.pdb
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\ref\Infrastractures.dll
+D:\Courses\WebApplication2\Infrastractures\obj\Debug\net10.0\Infrastractures.csproj.AssemblyReference.cache
